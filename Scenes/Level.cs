@@ -18,9 +18,13 @@ namespace GA.Ships
 
 		private PathDebugDrawer _pathVisualizer = null;
 
+		private CannonBallPool _cannonBallPool = null;
+
 		private PlayerShip _player = null;
 
 		public PlayerShip Player => _player;
+
+		public CannonBallPool CannonBallPool => _cannonBallPool;
 
 		public Pathfinder Pathfinder
 		{
@@ -48,6 +52,8 @@ namespace GA.Ships
 			Pathfinder = new Pathfinder(_grid);
 
 			_pathVisualizer = this.GetNode<PathDebugDrawer>();
+
+			_cannonBallPool = this.GetNode<CannonBallPool>();
 		}
 
 		public void DrawPath(IList<Vector3> path)

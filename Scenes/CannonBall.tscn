@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dlgvcydkfcoj7"]
+
+[ext_resource type="PackedScene" uid="uid://bifwq7n3qax08" path="res://Art/Models/GLB format/cannon-ball.glb" id="1_j47fv"]
+[ext_resource type="Script" uid="uid://p1jbc3ia1r6i" path="res://Code/CannonBall.cs" id="1_vaeiy"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gx0j5"]
+resource_local_to_scene = true
+radius = 0.32702458
+
+[node name="CannonBall" type="RigidBody3D" unique_id=1320575451]
+collision_layer = 0
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_vaeiy")
+
+[node name="cannon-ball2" parent="." unique_id=1528383598 instance=ExtResource("1_j47fv")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=868165673]
+shape = SubResource("SphereShape3D_gx0j5")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[editable path="cannon-ball2"]
