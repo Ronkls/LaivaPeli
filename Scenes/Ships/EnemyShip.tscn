@@ -22,8 +22,10 @@ script = ExtResource("8_5obky")
 States = [ExtResource("6_kvqdo"), ExtResource("7_e6xtg"), ExtResource("10_d6dxf")]
 metadata/_custom_type_script = "uid://ho260sd1auvl"
 
-[node name="SmallPirateShip" unique_id=1141487921 instance=ExtResource("1_34l84")]
+[node name="SmallPirateShip" unique_id=1141487921 node_paths=PackedStringArray("_rightCannon", "_leftCannon") instance=ExtResource("1_34l84")]
 script = ExtResource("2_elvtu")
+_rightCannon = NodePath("ship-pirate-small/cannon-right")
+_leftCannon = NodePath("ship-pirate-small/cannon-left")
 _pathPostprocessors = Array[Resource]([ExtResource("3_e6xtg")])
 _shipData = ExtResource("3_fwmpb")
 

@@ -9,6 +9,8 @@ namespace GA.Ships
 	public partial class EnemyShip : ShipBase
 	{
 		[Export] private PatrolPath _patrolPath = null;
+		[Export] private Node3D _rightCannon = null;
+		[Export] private Node3D _leftCannon = null;
 
 		#region Pathfinding
 		private float _pathfindingTimer = 0;
@@ -24,6 +26,9 @@ namespace GA.Ships
 		// should be stored here. States and actions modify that data.
 
 		public EnemyBrain Brain { get; private set; } = null;
+
+		public Node3D RightCannon => _rightCannon;
+		public Node3D LeftCannon => _leftCannon;
 
 		public PatrolPath PatrolPath => _patrolPath;
 

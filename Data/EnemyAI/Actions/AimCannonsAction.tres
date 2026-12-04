@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="AimCannonsAction" format=3 uid="uid://d2dte24t00n6u"]
+
+[ext_resource type="Script" uid="uid://lac2bvukismm" path="res://Code/Ship/EnemyAI/Actions/AimCannonsAction.cs" id="1_4gbox"]
+
+[resource]
+script = ExtResource("1_4gbox")
+ProcessMode = 2
+metadata/_custom_type_script = "uid://lac2bvukismm"
