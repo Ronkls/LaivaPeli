@@ -12,10 +12,12 @@ radius = 2.1430664
 height = 7.6814575
 
 [node name="SmallShip" unique_id=1755950333 instance=ExtResource("1_v5ojx")]
+collision_layer = 2
+collision_mask = 29
 script = ExtResource("2_mc6rq")
 _shipData = ExtResource("3_nkep0")
 
-[node name="ship-small" parent="." index="0" unique_id=1519176473]
+[node name="ship-small" parent="." index="0" unique_id=1831002832]
 script = ExtResource("2_khmyu")
 _floatAmplitude = 0.25
 _rollFrequency = 0.5

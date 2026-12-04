@@ -4,4 +4,5 @@
 
 [resource]
 script = ExtResource("1_jyiul")
+ProcessMode = 2
 metadata/_custom_type_script = "uid://d0w8f1n7r4b3g"

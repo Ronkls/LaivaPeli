@@ -25,8 +25,12 @@ namespace GA.Ships
             float rightAngle = rightCannonDirection.AngleTo(rightDirection);
             float leftAngle = leftCannonDirection.AngleTo(leftDirection);
 
-            Vector3 selectedCannonDirection = rightAngle <= leftAngle ? rightCannonDirection : leftCannonDirection;
-            Vector3 selectedTargetDirection = rightAngle <= leftAngle ? rightDirection : leftDirection;
+            bool useRightCannon = rightAngle <= leftAngle;
+
+            ship.SelectedCannon = useRightCannon ? ship.RightCannon : ship.LeftCannon;
+
+            Vector3 selectedCannonDirection = useRightCannon ? rightCannonDirection : leftCannonDirection;
+            Vector3 selectedTargetDirection = useRightCannon ? rightDirection : leftDirection;
 
             float angle = Mathf.Atan2(selectedCannonDirection.Cross(selectedTargetDirection).Y, selectedCannonDirection.Dot(selectedTargetDirection));
             float maxTurn = Mathf.DegToRad(ship.ShipData.RotationSpeed * deltaTime);

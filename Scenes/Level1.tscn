@@ -95,29 +95,38 @@ environment = SubResource("Environment_lbokr")
 
 [node name="patch-grass2" parent="Islands" unique_id=1184472724 instance=ExtResource("4_kylad")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.858284, -0.0052999854, 43.86017)
+collision_mask = 6
 
 [node name="patch-grass3" parent="Islands" unique_id=1453875562 instance=ExtResource("4_kylad")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.159199, -0.0052999854, 8.846371)
+collision_mask = 6
 
 [node name="patch-grass4" parent="Islands" unique_id=279031096 instance=ExtResource("4_kylad")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.158348, -0.0052999854, -0.44901276)
+collision_mask = 6
 
 [node name="patch-sand-foliage2" parent="Islands" unique_id=1589225860 instance=ExtResource("5_bdlbp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.318235, 9.536743e-07, 20.253311)
+collision_mask = 6
 
 [node name="patch-sand-foliage3" parent="Islands" unique_id=638738694 instance=ExtResource("5_bdlbp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8688679, 9.536743e-07, 29.01469)
+collision_mask = 6
 
 [node name="patch-sand2" parent="Islands" unique_id=4893057 instance=ExtResource("6_2h8qs")]
+collision_mask = 6
 
 [node name="patch-sand3" parent="Islands" unique_id=386276185 instance=ExtResource("6_2h8qs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.984539, -0.105400085, -33.490356)
+collision_mask = 6
 
 [node name="patch-sand4" parent="Islands" unique_id=840053532 instance=ExtResource("6_2h8qs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.727795, -0.105400085, -7.584736)
+collision_mask = 6
 
 [node name="patch-sand5" parent="Islands" unique_id=431683326 instance=ExtResource("6_2h8qs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.62743, -0.105400085, 34.456955)
+collision_mask = 6
 
 [node name="Bounds" type="Node3D" parent="." unique_id=7848182]
 
@@ -125,333 +134,441 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.62743, -0.105400085, 34.4
 
 [node name="rocks-a2" parent="Bounds/Top" unique_id=1934096203 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b2" parent="Bounds/Top" unique_id=1612649539 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c2" parent="Bounds/Top" unique_id=407659589 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a3" parent="Bounds/Top" unique_id=2045876908 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.489082, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b3" parent="Bounds/Top" unique_id=1848537170 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4890823, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c3" parent="Bounds/Top" unique_id=1775194713 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.489082, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a4" parent="Bounds/Top" unique_id=828068434 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.795815, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b4" parent="Bounds/Top" unique_id=1194010401 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.795815, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c4" parent="Bounds/Top" unique_id=1442024819 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.795815, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a5" parent="Bounds/Top" unique_id=1260942305 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.980957, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b5" parent="Bounds/Top" unique_id=1390107942 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.980957, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c5" parent="Bounds/Top" unique_id=327722928 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.980957, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a6" parent="Bounds/Top" unique_id=1512154601 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.558205, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b6" parent="Bounds/Top" unique_id=1947989743 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.558205, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c6" parent="Bounds/Top" unique_id=1686887044 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.558205, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a7" parent="Bounds/Top" unique_id=1141496439 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.61068, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b7" parent="Bounds/Top" unique_id=1250503991 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.61068, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c7" parent="Bounds/Top" unique_id=882849359 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6106796, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a8" parent="Bounds/Top" unique_id=249904918 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.187935, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b8" parent="Bounds/Top" unique_id=1045821486 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.187935, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c8" parent="Bounds/Top" unique_id=829841349 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.187935, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a9" parent="Bounds/Top" unique_id=1481563183 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.190727, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b9" parent="Bounds/Top" unique_id=126650747 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.190727, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c9" parent="Bounds/Top" unique_id=1764927122 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.190727, 0, -50)
+collision_mask = 14
 
 [node name="rocks-a10" parent="Bounds/Top" unique_id=464926717 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.983757, 0, -50)
+collision_mask = 14
 
 [node name="rocks-b10" parent="Bounds/Top" unique_id=927467870 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.983757, 0, -50)
+collision_mask = 14
 
 [node name="rocks-c10" parent="Bounds/Top" unique_id=2110752983 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.983757, 0, -50)
+collision_mask = 14
 
 [node name="Bottom" type="Node3D" parent="Bounds" unique_id=499356172]
 
 [node name="rocks-a2" parent="Bounds/Bottom" unique_id=1500171325 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b2" parent="Bounds/Bottom" unique_id=1511043207 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.51178, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c2" parent="Bounds/Bottom" unique_id=1383871830 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1555862, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a3" parent="Bounds/Bottom" unique_id=524362958 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.932465, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b3" parent="Bounds/Bottom" unique_id=1040704545 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.444244, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c3" parent="Bounds/Bottom" unique_id=2079991627 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7768784, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a4" parent="Bounds/Bottom" unique_id=573192782 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.746202, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b4" parent="Bounds/Bottom" unique_id=139069254 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.257982, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c4" parent="Bounds/Bottom" unique_id=777015049 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.590616, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a5" parent="Bounds/Bottom" unique_id=115709097 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.738037, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b5" parent="Bounds/Bottom" unique_id=570868135 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.249817, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c5" parent="Bounds/Bottom" unique_id=1871147033 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.582453, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a6" parent="Bounds/Bottom" unique_id=1399255971 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.136215, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b6" parent="Bounds/Bottom" unique_id=496639787 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.647995, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c6" parent="Bounds/Bottom" unique_id=657411825 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.98063, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a7" parent="Bounds/Bottom" unique_id=777122325 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.279449, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b7" parent="Bounds/Bottom" unique_id=1289014128 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7676697, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c7" parent="Bounds/Bottom" unique_id=36935499 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.435036, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a8" parent="Bounds/Bottom" unique_id=455096604 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.736992, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b8" parent="Bounds/Bottom" unique_id=1117386569 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.225212, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c8" parent="Bounds/Bottom" unique_id=1516696419 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.892578, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a9" parent="Bounds/Bottom" unique_id=548798884 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.610092, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b9" parent="Bounds/Bottom" unique_id=176738832 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.098312, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c9" parent="Bounds/Bottom" unique_id=892917959 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.76568, 0, 50.045128)
+collision_mask = 14
 
 [node name="rocks-a10" parent="Bounds/Bottom" unique_id=1834517910 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.483192, 0, 49.98575)
+collision_mask = 14
 
 [node name="rocks-b10" parent="Bounds/Bottom" unique_id=435304664 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.971413, 0, 50.104496)
+collision_mask = 14
 
 [node name="rocks-c10" parent="Bounds/Bottom" unique_id=1092119259 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.63878, 0, 50.045128)
+collision_mask = 14
 
 [node name="Left" type="Node3D" parent="Bounds" unique_id=1747647121]
 
 [node name="rocks-a2" parent="Bounds/Left" unique_id=765306534 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, 0)
+collision_mask = 14
 
 [node name="rocks-b2" parent="Bounds/Left" unique_id=1834306237 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, -3.7993915)
+collision_mask = 14
 
 [node name="rocks-c2" parent="Bounds/Left" unique_id=60868827 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, 3.6212945)
+collision_mask = 14
 
 [node name="rocks-a3" parent="Bounds/Left" unique_id=896135720 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, -11.160718)
+collision_mask = 14
 
 [node name="rocks-b3" parent="Bounds/Left" unique_id=1633557661 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, -14.96011)
+collision_mask = 14
 
 [node name="rocks-c3" parent="Bounds/Left" unique_id=1811341486 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, -7.5394235)
+collision_mask = 14
 
 [node name="rocks-a4" parent="Bounds/Left" unique_id=1440615070 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, -22.024609)
+collision_mask = 14
 
 [node name="rocks-b4" parent="Bounds/Left" unique_id=153573220 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, -25.824)
+collision_mask = 14
 
 [node name="rocks-c4" parent="Bounds/Left" unique_id=36645889 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, -18.403313)
+collision_mask = 14
 
 [node name="rocks-a5" parent="Bounds/Left" unique_id=1184761325 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, -32.532307)
+collision_mask = 14
 
 [node name="rocks-b5" parent="Bounds/Left" unique_id=2047111275 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, -36.331696)
+collision_mask = 14
 
 [node name="rocks-c5" parent="Bounds/Left" unique_id=204706643 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, -28.91101)
+collision_mask = 14
 
 [node name="rocks-a6" parent="Bounds/Left" unique_id=1368792300 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, -43.396194)
+collision_mask = 14
 
 [node name="rocks-b6" parent="Bounds/Left" unique_id=1328896721 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, -47.19558)
+collision_mask = 14
 
 [node name="rocks-c6" parent="Bounds/Left" unique_id=297474778 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, -39.774895)
+collision_mask = 14
 
 [node name="rocks-a7" parent="Bounds/Left" unique_id=1465396433 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, 10.80452)
+collision_mask = 14
 
 [node name="rocks-b7" parent="Bounds/Left" unique_id=488325549 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, 7.0051346)
+collision_mask = 14
 
 [node name="rocks-c7" parent="Bounds/Left" unique_id=337590200 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, 14.425819)
+collision_mask = 14
 
 [node name="rocks-a8" parent="Bounds/Left" unique_id=618420452 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, 21.134115)
+collision_mask = 14
 
 [node name="rocks-b8" parent="Bounds/Left" unique_id=999994173 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, 17.33473)
+collision_mask = 14
 
 [node name="rocks-c8" parent="Bounds/Left" unique_id=976929884 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, 24.755415)
+collision_mask = 14
 
 [node name="rocks-a9" parent="Bounds/Left" unique_id=1162697182 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, 31.404352)
+collision_mask = 14
 
 [node name="rocks-b9" parent="Bounds/Left" unique_id=1563619844 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, 27.604967)
+collision_mask = 14
 
 [node name="rocks-c9" parent="Bounds/Left" unique_id=2114019589 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, 35.02565)
+collision_mask = 14
 
 [node name="rocks-a10" parent="Bounds/Left" unique_id=466814889 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.163857, 0, 42.98063)
+collision_mask = 14
 
 [node name="rocks-b10" parent="Bounds/Left" unique_id=1020602991 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.04513, 0, 39.181244)
+collision_mask = 14
 
 [node name="rocks-c10" parent="Bounds/Left" unique_id=414919482 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.104492, 0, 46.60193)
+collision_mask = 14
 
 [node name="Right" type="Node3D" parent="Bounds" unique_id=241112111]
 
 [node name="rocks-a2" parent="Bounds/Right" unique_id=445175751 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, 0)
+collision_mask = 14
 
 [node name="rocks-b2" parent="Bounds/Right" unique_id=1058392447 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, -4.2149515)
+collision_mask = 14
 
 [node name="rocks-c2" parent="Bounds/Right" unique_id=1790579427 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, 3.5025687)
+collision_mask = 14
 
 [node name="rocks-a3" parent="Bounds/Right" unique_id=266370914 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, 11.041986)
+collision_mask = 14
 
 [node name="rocks-b3" parent="Bounds/Right" unique_id=618015894 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, 6.827035)
+collision_mask = 14
 
 [node name="rocks-c3" parent="Bounds/Right" unique_id=657035577 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, 14.544556)
+collision_mask = 14
 
 [node name="rocks-a4" parent="Bounds/Right" unique_id=1668831311 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, 22.321434)
+collision_mask = 14
 
 [node name="rocks-b4" parent="Bounds/Right" unique_id=644731189 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, 18.106483)
+collision_mask = 14
 
 [node name="rocks-c4" parent="Bounds/Right" unique_id=1006876555 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, 25.824003)
+collision_mask = 14
 
 [node name="rocks-a5" parent="Bounds/Right" unique_id=1295559818 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, 33.363422)
+collision_mask = 14
 
 [node name="rocks-b5" parent="Bounds/Right" unique_id=1019145231 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, 29.148472)
+collision_mask = 14
 
 [node name="rocks-c5" parent="Bounds/Right" unique_id=1128271513 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, 36.86599)
+collision_mask = 14
 
 [node name="rocks-a6" parent="Bounds/Right" unique_id=544357260 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, 44.583508)
+collision_mask = 14
 
 [node name="rocks-b6" parent="Bounds/Right" unique_id=1443051239 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, 40.368557)
+collision_mask = 14
 
 [node name="rocks-c6" parent="Bounds/Right" unique_id=1357323697 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, 48.086075)
+collision_mask = 14
 
 [node name="rocks-a7" parent="Bounds/Right" unique_id=165396331 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, -11.516899)
+collision_mask = 14
 
 [node name="rocks-b7" parent="Bounds/Right" unique_id=959553044 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, -15.73185)
+collision_mask = 14
 
 [node name="rocks-c7" parent="Bounds/Right" unique_id=1916920238 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, -8.014332)
+collision_mask = 14
 
 [node name="rocks-a8" parent="Bounds/Right" unique_id=865656089 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, -23.033808)
+collision_mask = 14
 
 [node name="rocks-b8" parent="Bounds/Right" unique_id=550306280 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, -27.248758)
+collision_mask = 14
 
 [node name="rocks-c8" parent="Bounds/Right" unique_id=1460325281 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, -19.53124)
+collision_mask = 14
 
 [node name="rocks-a9" parent="Bounds/Right" unique_id=891284066 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, -34.728813)
+collision_mask = 14
 
 [node name="rocks-b9" parent="Bounds/Right" unique_id=1730568985 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, -38.943764)
+collision_mask = 14
 
 [node name="rocks-c9" parent="Bounds/Right" unique_id=1634587652 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, -31.226248)
+collision_mask = 14
 
 [node name="rocks-a10" parent="Bounds/Right" unique_id=1227511497 instance=ExtResource("7_rpty4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.104496, 0, -44.346027)
+collision_mask = 14
 
 [node name="rocks-b10" parent="Bounds/Right" unique_id=717534040 instance=ExtResource("8_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.045135, 0, -48.560978)
+collision_mask = 14
 
 [node name="rocks-c10" parent="Bounds/Right" unique_id=112829224 instance=ExtResource("9_06um6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, -40.84346)
+collision_mask = 14
 
 [node name="NavigationGrid" type="Node3D" parent="." unique_id=1547683577]
 script = ExtResource("10_bdlbp")
@@ -460,7 +577,7 @@ GridSize = Vector2i(100, 100)
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1385627526 node_paths=PackedStringArray("_target")]
 transform = Transform3D(1, 0, 0, 0, -0.11524884, 0.9933367, 0, -0.9933367, -0.11524884, 0, 11.518807, -47.70407)
 script = ExtResource("12_yji5v")
-_target = NodePath("../SmallShip")
+_target = NodePath("../PlayerShip")
 _maxDistance = 24.0
 _elevationAngle = -45.0
 _yawAngle = 0.0
@@ -470,6 +587,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.031498, 0, 3.2909489)
 script = ExtResource("12_rpty4")
 
 [node name="Shallow1" type="Area3D" parent="." unique_id=1692232102]
+collision_mask = 6
 
 [node name="grass-patch2" parent="Shallow1" unique_id=608441935 instance=ExtResource("12_6jj8j")]
 
@@ -531,6 +649,7 @@ Priority = 10
 
 [node name="Shallow2" type="Area3D" parent="." unique_id=1239528311]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.598785, 0, -7.5234375)
+collision_mask = 6
 
 [node name="grass-patch2" parent="Shallow2" unique_id=1003390867 instance=ExtResource("12_6jj8j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.615526, 0, -12.185804)
@@ -602,14 +721,15 @@ script = ExtResource("13_06um6")
 MovementCost = 5
 Priority = 10
 
-[node name="SmallShip" parent="." unique_id=1755950333 instance=ExtResource("18_jgorv")]
+[node name="PlayerShip" parent="." unique_id=1755950333 instance=ExtResource("18_jgorv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.292449, -0.5441879, 0)
 
-[node name="SmallPirateShip" parent="." unique_id=1141487921 node_paths=PackedStringArray("_patrolPath") instance=ExtResource("19_q1ws5")]
+[node name="EnemyShip" parent="." unique_id=1141487921 node_paths=PackedStringArray("_patrolPath") instance=ExtResource("19_q1ws5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -33.58643)
 _patrolPath = NodePath("../EnemyPath1")
 
 [node name="Floor" type="StaticBody3D" parent="." unique_id=2002448557]
+collision_mask = 14
 
 [node name="Water" type="MeshInstance3D" parent="Floor" unique_id=48245465]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09366989, 0.091228485, 0.06054592)
@@ -663,22 +783,32 @@ _segmentWidth = 0.5
 
 [node name="chest2" parent="Loot" unique_id=1338502981 instance=ExtResource("21_fh0sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41, 0, 0)
+collision_layer = 16
+collision_mask = 2
 _containedLoot = 1
 
 [node name="chest3" parent="Loot" unique_id=917502398 instance=ExtResource("21_fh0sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.92348, 0, 34.84413)
+collision_layer = 16
+collision_mask = 2
 _containedLoot = 16
 
 [node name="chest4" parent="Loot" unique_id=1609574454 instance=ExtResource("21_fh0sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.29506, 0, 26.760443)
+collision_layer = 16
+collision_mask = 2
 _containedLoot = 2
 
 [node name="chest6" parent="Loot" unique_id=495882289 instance=ExtResource("21_fh0sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.780489, 0, 16.386763)
+collision_layer = 16
+collision_mask = 2
 _containedLoot = 2
 
 [node name="chest5" parent="Loot" unique_id=2097965236 instance=ExtResource("21_fh0sh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.753517, 0, -20.600012)
+collision_layer = 16
+collision_mask = 2
 _containedLoot = 96
 
 [node name="CannonBallPool" type="Node" parent="." unique_id=30487100]

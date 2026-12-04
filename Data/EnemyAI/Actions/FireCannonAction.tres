@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="FireCannonAction" format=3 uid="uid://bpxrqaf3l3523"]
+
+[ext_resource type="Script" uid="uid://d0v01kddn1jqu" path="res://Code/Ship/EnemyAI/Actions/FireCannonAction.cs" id="1_kqjop"]
+
+[resource]
+script = ExtResource("1_kqjop")
+_fireForce = 25.0
+ProcessMode = 2
+metadata/_custom_type_script = "uid://d0v01kddn1jqu"

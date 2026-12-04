@@ -11,8 +11,17 @@ namespace GA.Ships
 		private float _lifeTimer = 0f;
 		private bool _isActive = false;
 
+		private uint _collisionLayer;
+		private uint _collisionMask;
+
 		public override void _Ready()
 		{
+			_collisionLayer = CollisionLayer;
+			_collisionMask = CollisionMask;
+
+			ContactMonitor = true;
+			MaxContactsReported = 1;
+
 			BodyEntered += OnBodyEntered;
 		}
 
@@ -52,6 +61,8 @@ namespace GA.Ships
 
 		private void OnBodyEntered(Node body)
 		{
+			GD.Print($"Connonball hit : {body.Name}");
+			
 			if (!_isActive)
 				return;
 
@@ -70,8 +81,13 @@ namespace GA.Ships
 		{
 			_isActive = false;
 
+			Visible = false;
+
+			CollisionLayer = 0;
+			CollisionMask = 0;
+
 			Freeze = true;
-			Sleeping = false;
+			Sleeping = true;
 
 			LinearVelocity = Vector3.Zero;
 			AngularVelocity = Vector3.Zero;
@@ -79,6 +95,11 @@ namespace GA.Ships
 
 		public void Activate()
 		{
+			Visible = true;
+
+			CollisionLayer = _collisionLayer;
+			CollisionMask = _collisionMask;
+
 			Freeze = false;
 			Sleeping = false;
 		}

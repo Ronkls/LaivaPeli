@@ -30,7 +30,7 @@ namespace GA.Ships
             return cannonBall;
         }
 
-        private CannonBall GetCannonBall()
+        public CannonBall GetCannonBall()
         {
             CannonBall cannonBall = _availableBalls.Count > 0 ? _availableBalls.Dequeue() : CreateCannonBall();
 

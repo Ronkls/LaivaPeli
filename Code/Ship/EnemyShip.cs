@@ -27,6 +27,9 @@ namespace GA.Ships
 
 		public EnemyBrain Brain { get; private set; } = null;
 
+		public Node3D SelectedCannon { get; set; }
+		public float CannonFireCooldown { get; set; } = 0f;
+
 		public Node3D RightCannon => _rightCannon;
 		public Node3D LeftCannon => _leftCannon;
 
