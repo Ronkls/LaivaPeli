@@ -11,6 +11,7 @@
 [ext_resource type="Resource" uid="uid://d0omr00ixowl5" path="res://Data/EnemyAI/States/Chase.tres" id="7_e6xtg"]
 [ext_resource type="Script" uid="uid://ho260sd1auvl" path="res://Code/Ship/EnemyAI/AIStateSet.cs" id="8_5obky"]
 [ext_resource type="Resource" uid="uid://vsdy5obma0i6" path="res://Data/EnemyAI/States/IDs/PatrolID.tres" id="9_d6dxf"]
+[ext_resource type="Resource" uid="uid://c2pywt4ecnhff" path="res://Data/EnemyAI/States/Shoot.tres" id="10_d6dxf"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_34l84"]
 radius = 2.1430664
@@ -18,7 +19,7 @@ height = 7.6814575
 
 [sub_resource type="Resource" id="Resource_tajgw"]
 script = ExtResource("8_5obky")
-States = [ExtResource("6_kvqdo"), ExtResource("7_e6xtg")]
+States = [ExtResource("6_kvqdo"), ExtResource("7_e6xtg"), ExtResource("10_d6dxf")]
 metadata/_custom_type_script = "uid://ho260sd1auvl"
 
 [node name="SmallPirateShip" unique_id=1141487921 instance=ExtResource("1_34l84")]
@@ -26,7 +27,7 @@ script = ExtResource("2_elvtu")
 _pathPostprocessors = Array[Resource]([ExtResource("3_e6xtg")])
 _shipData = ExtResource("3_fwmpb")
 
-[node name="ship-pirate-small" parent="." index="0" unique_id=1080368293]
+[node name="ship-pirate-small" parent="." index="0" unique_id=186255027]
 script = ExtResource("2_sypwe")
 _floatAmplitude = 0.25
 _rollFrequency = 0.5

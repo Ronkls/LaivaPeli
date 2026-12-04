@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="StopMovementAction" format=3 uid="uid://dpngsqrjk2ov8"]
+
+[ext_resource type="Script" uid="uid://d0w8f1n7r4b3g" path="res://Code/Ship/EnemyAI/Actions/StopMovementAction.cs" id="1_jyiul"]
+
+[resource]
+script = ExtResource("1_jyiul")
+metadata/_custom_type_script = "uid://d0w8f1n7r4b3g"
