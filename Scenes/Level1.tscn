@@ -13,10 +13,28 @@
 [ext_resource type="Script" uid="uid://dw0x1ywrm177y" path="res://Code/Pathfinding/NavigationGrid.cs" id="10_bdlbp"]
 [ext_resource type="PackedScene" uid="uid://bi28idaw4k43y" path="res://Art/Models/GLB format/grass-patch.glb" id="12_6jj8j"]
 [ext_resource type="Script" uid="uid://dfgn7obpkuywd" path="res://Code/Pathfinding/Testing/PathfindingDistance.cs" id="12_rpty4"]
+[ext_resource type="Script" uid="uid://dcd87n363xavl" path="res://Code/FollowCamera.cs" id="12_yji5v"]
 [ext_resource type="Script" uid="uid://ftx3scowqqc5" path="res://Code/Pathfinding/NavigationObject.cs" id="13_06um6"]
-[ext_resource type="Script" uid="uid://dk2xdb5406g73" path="res://Code/Pathfinding/PrototypeSeeker.cs" id="15_ug0sv"]
 [ext_resource type="Script" uid="uid://bxf323gmb80ay" path="res://Code/Pathfinding/PathDebugDrawer.cs" id="16_0wsr5"]
-[ext_resource type="Resource" uid="uid://ct50ivg3y3mii" path="res://Data/SimplifyPath.tres" id="16_jgorv"]
+[ext_resource type="PackedScene" uid="uid://bprh4mkm82u83" path="res://Scenes/Ships/PlayerShip.tscn" id="18_jgorv"]
+[ext_resource type="PackedScene" uid="uid://t28oc6yqfvp2" path="res://Scenes/Ships/EnemyShip.tscn" id="19_q1ws5"]
+[ext_resource type="PackedScene" uid="uid://bihmedxqtvo4w" path="res://Scenes/LevelObjects/TreasureChest.tscn" id="21_fh0sh"]
+[ext_resource type="Script" uid="uid://dsuobah0liq4t" path="res://Code/Ship/PatrolPath/PatrolPath.cs" id="21_ulvkb"]
+[ext_resource type="Script" uid="uid://1vrpqbn60nuo" path="res://Code/Ship/PatrolPath/Waypoint.cs" id="22_fh0sh"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_k1igm"]
+panorama = ExtResource("3_joc8x")
+
+[sub_resource type="Sky" id="Sky_1vj35"]
+sky_material = SubResource("PanoramaSkyMaterial_k1igm")
+
+[sub_resource type="Environment" id="Environment_lbokr"]
+background_mode = 2
+sky = SubResource("Sky_1vj35")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yky2d"]
+height = 2.6339417
+radius = 5.169922
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_3vykb"]
 
@@ -60,29 +78,10 @@ size = Vector2(100, 100)
 material = ExtResource("2_joc8x")
 size = Vector2(100, 100)
 
-[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_k1igm"]
-panorama = ExtResource("3_joc8x")
-
-[sub_resource type="Sky" id="Sky_1vj35"]
-sky_material = SubResource("PanoramaSkyMaterial_k1igm")
-
-[sub_resource type="Environment" id="Environment_lbokr"]
-background_mode = 2
-sky = SubResource("Sky_1vj35")
-
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_yky2d"]
-height = 2.6339417
-radius = 5.169922
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_yky2d"]
 
 [node name="Level" type="Node3D" unique_id=1271523175]
 script = ExtResource("1_2h8qs")
-
-[node name="Water" type="MeshInstance3D" parent="." unique_id=48245465]
-mesh = SubResource("PlaneMesh_1vj35")
-
-[node name="Bottom" type="MeshInstance3D" parent="Water" unique_id=2060591331]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
-mesh = SubResource("PlaneMesh_lbokr")
 
 [node name="Sun" type="DirectionalLight3D" parent="." unique_id=1710482563]
 transform = Transform3D(-0.045941114, 0.9987228, -0.021028548, -0.8690383, -0.02957713, 0.49386, 0.49260733, 0.040962845, 0.869287, 0, 33.63716, 0)
@@ -455,16 +454,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.04512, 0, -40.84346)
 [node name="NavigationGrid" type="Node3D" parent="." unique_id=1547683577]
 script = ExtResource("10_bdlbp")
 GridSize = Vector2i(100, 100)
-DrawDebugGrid = true
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1385627526]
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1385627526 node_paths=PackedStringArray("_target")]
 transform = Transform3D(1, 0, 0, 0, -0.11524884, 0.9933367, 0, -0.9933367, -0.11524884, 0, 11.518807, -47.70407)
+script = ExtResource("12_yji5v")
+_target = NodePath("../SmallShip")
+_maxDistance = 24.0
+_elevationAngle = -45.0
+_yawAngle = 0.0
 
 [node name="DistanceTest" type="Node3D" parent="." unique_id=2140708446]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.031498, 0, 3.2909489)
 script = ExtResource("12_rpty4")
-_distance = 25
-_includeDiagonals = true
 
 [node name="Shallow1" type="Area3D" parent="." unique_id=1692232102]
 
@@ -599,16 +600,81 @@ script = ExtResource("13_06um6")
 MovementCost = 5
 Priority = 10
 
-[node name="PrototypeSeeker" type="Node3D" parent="." unique_id=638117760 node_paths=PackedStringArray("_targetNode")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.318624, 0, -9.516527)
-script = ExtResource("15_ug0sv")
-_algorithm = 3
-_targetNode = NodePath("Target")
-_postProcessors = Array[Resource]([ExtResource("16_jgorv")])
+[node name="SmallShip" parent="." unique_id=1755950333 instance=ExtResource("18_jgorv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.292449, -0.5441879, 0)
 
-[node name="Target" type="Node3D" parent="PrototypeSeeker" unique_id=1206835674]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68.94413, 0, -4.886297)
+[node name="SmallPirateShip" parent="." unique_id=1141487921 node_paths=PackedStringArray("_patrolPath") instance=ExtResource("19_q1ws5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -33.58643)
+_patrolPath = NodePath("../EnemyPath1")
 
-[node name="PathVisualizer" type="Node3D" parent="PrototypeSeeker" unique_id=1928270184]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6813755, 0, -12.483473)
+[node name="Floor" type="StaticBody3D" parent="." unique_id=2002448557]
+
+[node name="Water" type="MeshInstance3D" parent="Floor" unique_id=48245465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09366989, 0.091228485, 0.06054592)
+mesh = SubResource("PlaneMesh_1vj35")
+
+[node name="Bottom" type="MeshInstance3D" parent="Floor/Water" unique_id=2060591331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+mesh = SubResource("PlaneMesh_lbokr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=415828310]
+shape = SubResource("WorldBoundaryShape3D_yky2d")
+
+[node name="EnemyPath1" type="Node3D" parent="." unique_id=45474886]
+script = ExtResource("21_ulvkb")
+
+[node name="Waypoint" type="Node3D" parent="EnemyPath1" unique_id=339756960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.575104, 0, -44.639893)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="Waypoint2" type="Node3D" parent="EnemyPath1" unique_id=1126198758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.134422, 0, -36.276527)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="Waypoint3" type="Node3D" parent="EnemyPath1" unique_id=134449160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.12249, 0, -7.8693275)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="Waypoint4" type="Node3D" parent="EnemyPath1" unique_id=1991919656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.217888, 0, 9.316153)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="Waypoint5" type="Node3D" parent="EnemyPath1" unique_id=637350000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.268944, 0, -1.1292286)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="Waypoint6" type="Node3D" parent="EnemyPath1" unique_id=1749810278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8817368, 0, -27.030958)
+script = ExtResource("22_fh0sh")
+metadata/_custom_type_script = "uid://1vrpqbn60nuo"
+
+[node name="PathVisualizer" type="Node3D" parent="." unique_id=1741353486]
 script = ExtResource("16_0wsr5")
+_segmentWidth = 0.5
+
+[node name="Loot" type="Node3D" parent="." unique_id=2108373998]
+
+[node name="chest2" parent="Loot" unique_id=1338502981 instance=ExtResource("21_fh0sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41, 0, 0)
+_containedLoot = 1
+
+[node name="chest3" parent="Loot" unique_id=917502398 instance=ExtResource("21_fh0sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.92348, 0, 34.84413)
+_containedLoot = 16
+
+[node name="chest4" parent="Loot" unique_id=1609574454 instance=ExtResource("21_fh0sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.29506, 0, 26.760443)
+_containedLoot = 2
+
+[node name="chest6" parent="Loot" unique_id=495882289 instance=ExtResource("21_fh0sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.780489, 0, 16.386763)
+_containedLoot = 2
+
+[node name="chest5" parent="Loot" unique_id=2097965236 instance=ExtResource("21_fh0sh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.753517, 0, -20.600012)
+_containedLoot = 96
