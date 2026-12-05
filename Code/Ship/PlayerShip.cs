@@ -70,6 +70,8 @@ namespace GA.Ships
 			if (_isDead)
 				return;
 			_isDead = true;
+			
+			Visible = false;
 
 			Velocity = Vector3.Zero;
 			GD.Print("Game Over. Player died :c");

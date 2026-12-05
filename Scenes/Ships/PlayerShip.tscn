@@ -7,17 +7,19 @@
 [ext_resource type="PackedScene" uid="uid://28bsh6lqsv5x" path="res://Art/Models/GLB format/cannon.glb" id="5_nh35r"]
 [ext_resource type="Script" uid="uid://b8i504lmjvg2w" path="res://Code/Ship/Inventory.cs" id="6_17ako"]
 [ext_resource type="Script" uid="uid://cal6kwj0ncbwu" path="res://Code/Components/HealthComponent.cs" id="7_v0yey"]
+[ext_resource type="PackedScene" uid="uid://m5n1ruf1gjwf" path="res://Scenes/HealthBar.tscn" id="8_ji362"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yky2d"]
 radius = 2.1430664
 height = 7.6814575
 
-[node name="SmallShip" unique_id=1755950333 node_paths=PackedStringArray("_healthComponent") instance=ExtResource("1_v5ojx")]
+[node name="SmallShip" unique_id=1755950333 node_paths=PackedStringArray("_healthComponent", "_healthBar") instance=ExtResource("1_v5ojx")]
 collision_layer = 2
 collision_mask = 29
 script = ExtResource("2_mc6rq")
 _shipData = ExtResource("3_nkep0")
 _healthComponent = NodePath("HealthComponent")
+_healthBar = NodePath("HealthBar")
 
 [node name="ship-small" parent="." index="0" unique_id=1831002832]
 script = ExtResource("2_khmyu")
@@ -42,3 +44,6 @@ script = ExtResource("6_17ako")
 [node name="HealthComponent" type="Node" parent="." index="3" unique_id=1519487819]
 script = ExtResource("7_v0yey")
 metadata/_custom_type_script = "uid://cal6kwj0ncbwu"
+
+[node name="HealthBar" parent="." index="4" unique_id=222580700 instance=ExtResource("8_ji362")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.608208, 0)

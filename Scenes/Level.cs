@@ -68,5 +68,19 @@ namespace GA.Ships
 		{
 			_player = player;
 		}
+
+		public override void _Input(InputEvent @event)
+		{
+			if (@event.IsActionPressed("EnemyTakeDamage"))
+			{
+				EnemyShip enemy = GetTree().GetFirstNodeInGroup("PirateShips") as EnemyShip;
+
+				if (enemy != null && enemy.Health != null)
+				{
+					enemy.Health.TakeDamage(25f);
+					GD.Print($"Enemy took damage. Health: {enemy.Health.CurrentHealth}");
+				}
+			}
+		}
 	}
 }

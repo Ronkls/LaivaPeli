@@ -86,6 +86,8 @@ namespace GA.Ships
 		{
 			base._Ready();
 
+			AddToGroup("PirateShips");
+
 			Brain = this.GetNode<EnemyBrain>();
 			if (Brain != null)
 			{
@@ -94,6 +96,19 @@ namespace GA.Ships
 			else
 			{
 				GD.PushError("Brain for the enemy ship can't be found!");
+			}
+
+			if (Health != null)
+			{
+				Health.Died += OnEnemyDied;
+			}
+		}
+
+		public override void _ExitTree()
+		{
+			if (Health != null)
+			{
+				Health.Died -= OnEnemyDied;
 			}
 		}
 
@@ -161,6 +176,12 @@ namespace GA.Ships
 			_pathfindingTimer = 0;
 			CurrentPathfindingDirection = Vector3.Zero;
 			CurrentWaypointIndex = 0;
+		}
+
+		private void OnEnemyDied()
+		{
+			GD.Print($"{Name} was destroyed!");
+			QueueFree();
 		}
 	}
 }

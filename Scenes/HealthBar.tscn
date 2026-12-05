@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://m5n1ruf1gjwf"]
+
+[ext_resource type="Script" uid="uid://dvhgfqqq6ske2" path="res://Code/HealthBar.cs" id="1_1f0m8"]
+
+[node name="HealthBar" type="Node3D" unique_id=222580700 node_paths=PackedStringArray("_viewport", "_progressBar", "_sprite")]
+script = ExtResource("1_1f0m8")
+_viewport = NodePath("SubViewport")
+_progressBar = NodePath("SubViewport/ProgressBar")
+_sprite = NodePath("Sprite3D")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=331352923]
+transparent_bg = true
+size = Vector2i(200, 24)
+render_target_update_mode = 4
+
+[node name="ProgressBar" type="ProgressBar" parent="SubViewport" unique_id=1751055969]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+show_percentage = false
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1903656585]
+billboard = 1

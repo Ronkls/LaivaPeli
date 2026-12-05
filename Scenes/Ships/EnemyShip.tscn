@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://vsdy5obma0i6" path="res://Data/EnemyAI/States/IDs/PatrolID.tres" id="9_d6dxf"]
 [ext_resource type="Resource" uid="uid://c2pywt4ecnhff" path="res://Data/EnemyAI/States/Shoot.tres" id="10_d6dxf"]
 [ext_resource type="Script" uid="uid://cal6kwj0ncbwu" path="res://Code/Components/HealthComponent.cs" id="13_cft70"]
+[ext_resource type="PackedScene" uid="uid://m5n1ruf1gjwf" path="res://Scenes/HealthBar.tscn" id="14_w8ckj"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_34l84"]
 radius = 2.1430664
@@ -23,7 +24,7 @@ script = ExtResource("8_5obky")
 States = [ExtResource("6_kvqdo"), ExtResource("7_e6xtg"), ExtResource("10_d6dxf")]
 metadata/_custom_type_script = "uid://ho260sd1auvl"
 
-[node name="SmallPirateShip" unique_id=1141487921 node_paths=PackedStringArray("_rightCannon", "_leftCannon", "_healthComponent") instance=ExtResource("1_34l84")]
+[node name="SmallPirateShip" unique_id=1141487921 node_paths=PackedStringArray("_rightCannon", "_leftCannon", "_healthComponent", "_healthBar") instance=ExtResource("1_34l84")]
 collision_layer = 4
 collision_mask = 7
 script = ExtResource("2_elvtu")
@@ -32,6 +33,7 @@ _leftCannon = NodePath("ship-pirate-small/cannon-left")
 _pathPostprocessors = Array[Resource]([ExtResource("3_e6xtg")])
 _shipData = ExtResource("3_fwmpb")
 _healthComponent = NodePath("HealthComponent")
+_healthBar = NodePath("HealthBar")
 
 [node name="ship-pirate-small" parent="." index="0" unique_id=186255027]
 script = ExtResource("2_sypwe")
@@ -58,3 +60,6 @@ _initialStateID = ExtResource("9_d6dxf")
 [node name="HealthComponent" type="Node" parent="." index="3" unique_id=593354737]
 script = ExtResource("13_cft70")
 metadata/_custom_type_script = "uid://cal6kwj0ncbwu"
+
+[node name="HealthBar" parent="." index="4" unique_id=222580700 instance=ExtResource("14_w8ckj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.172767, 0)
