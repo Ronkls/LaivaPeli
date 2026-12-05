@@ -18,7 +18,7 @@ namespace GA.Ships
 			}
 
 			PlayerShip player = Level.Current.Player;
-			if (player == null)
+			if (player == null || player.Health == null || player.Health.CurrentHealth <= 0f)
 			{
 				return false;
 			}

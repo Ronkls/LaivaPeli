@@ -5,6 +5,8 @@ namespace GA.Ships
 {
 	public partial class CannonBall : RigidBody3D
 	{
+		[Export] private float _damage = 25f;
+
 		private const float LifeTime = 5f;
 
 		private CannonBallPool _pool = null;
@@ -62,9 +64,14 @@ namespace GA.Ships
 		private void OnBodyEntered(Node body)
 		{
 			GD.Print($"Connonball hit : {body.Name}");
-			
+
 			if (!_isActive)
 				return;
+
+			if (body is ShipBase ship && ship.Health != null)
+			{
+				ship.Health.TakeDamage(_damage);
+			}
 
 			ReturnToPool();
 		}

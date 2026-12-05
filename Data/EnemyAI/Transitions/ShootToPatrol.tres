@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AITransition" format=3 uid="uid://bcwqy25ex25wj"]
+
+[ext_resource type="Script" uid="uid://dnpmv23pscj8t" path="res://Code/Ship/EnemyAI/AITransition.cs" id="1_2tqjb"]
+[ext_resource type="Resource" uid="uid://dumtnjkdocyin" path="res://Data/EnemyAI/Conditions/IsPlayerDead.tres" id="1_7gbtl"]
+[ext_resource type="Resource" uid="uid://vsdy5obma0i6" path="res://Data/EnemyAI/States/IDs/PatrolID.tres" id="2_7gbtl"]
+
+[resource]
+script = ExtResource("1_2tqjb")
+Condition = ExtResource("1_7gbtl")
+TargetStateID = ExtResource("2_7gbtl")
+metadata/_custom_type_script = "uid://dnpmv23pscj8t"

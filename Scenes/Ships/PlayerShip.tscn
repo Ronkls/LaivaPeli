@@ -6,16 +6,18 @@
 [ext_resource type="Resource" uid="uid://dp7egbqp41vi2" path="res://Data/PlayerShipData.tres" id="3_nkep0"]
 [ext_resource type="PackedScene" uid="uid://28bsh6lqsv5x" path="res://Art/Models/GLB format/cannon.glb" id="5_nh35r"]
 [ext_resource type="Script" uid="uid://b8i504lmjvg2w" path="res://Code/Ship/Inventory.cs" id="6_17ako"]
+[ext_resource type="Script" uid="uid://cal6kwj0ncbwu" path="res://Code/Components/HealthComponent.cs" id="7_v0yey"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yky2d"]
 radius = 2.1430664
 height = 7.6814575
 
-[node name="SmallShip" unique_id=1755950333 instance=ExtResource("1_v5ojx")]
+[node name="SmallShip" unique_id=1755950333 node_paths=PackedStringArray("_healthComponent") instance=ExtResource("1_v5ojx")]
 collision_layer = 2
 collision_mask = 29
 script = ExtResource("2_mc6rq")
 _shipData = ExtResource("3_nkep0")
+_healthComponent = NodePath("HealthComponent")
 
 [node name="ship-small" parent="." index="0" unique_id=1831002832]
 script = ExtResource("2_khmyu")
@@ -36,3 +38,7 @@ debug_color = Color(0.8276356, 0.0015378738, 0.9516199, 0.41960785)
 
 [node name="Inventory" type="Node" parent="." index="2" unique_id=675726252]
 script = ExtResource("6_17ako")
+
+[node name="HealthComponent" type="Node" parent="." index="3" unique_id=1519487819]
+script = ExtResource("7_v0yey")
+metadata/_custom_type_script = "uid://cal6kwj0ncbwu"

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="IsPlayerDeadCondition" format=3 uid="uid://dumtnjkdocyin"]
+
+[ext_resource type="Script" uid="uid://clreimlckxoj6" path="res://Code/Ship/EnemyAI/Conditions/IsPlayerDeadCondition.cs" id="1_mq58x"]
+
+[resource]
+script = ExtResource("1_mq58x")
+_invertDecision = true
+metadata/_custom_type_script = "uid://clreimlckxoj6"

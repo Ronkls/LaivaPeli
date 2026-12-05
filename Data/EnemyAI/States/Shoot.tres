@@ -6,10 +6,11 @@
 [ext_resource type="Resource" uid="uid://d2dte24t00n6u" path="res://Data/EnemyAI/Actions/AimCannonsAction.tres" id="3_6ax0v"]
 [ext_resource type="Resource" uid="uid://b8ubil5qsvdlm" path="res://Data/EnemyAI/Transitions/ShootToChase.tres" id="3_cx5tv"]
 [ext_resource type="Resource" uid="uid://bpxrqaf3l3523" path="res://Data/EnemyAI/Actions/FireCannonAction.tres" id="4_jtbw8"]
+[ext_resource type="Resource" uid="uid://bcwqy25ex25wj" path="res://Data/EnemyAI/Transitions/ShootToPatrol.tres" id="6_3ivwy"]
 
 [resource]
 script = ExtResource("1_u31k0")
 ID = ExtResource("1_3qdsj")
 RunActions = [ExtResource("2_eanrx"), ExtResource("3_6ax0v"), ExtResource("4_jtbw8")]
-Transitions = [ExtResource("3_cx5tv")]
+Transitions = [ExtResource("3_cx5tv"), ExtResource("6_3ivwy")]
 metadata/_custom_type_script = "uid://c8wl0t4x2j4cd"

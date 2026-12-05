@@ -5,6 +5,9 @@ namespace GA.Ships
 	public abstract partial class ShipBase : CharacterBody3D
 	{
 		[Export] private ShipData _shipData = null;
+		[Export] private HealthComponent _healthComponent = null;
+
 		public ShipData ShipData => _shipData;
+		public HealthComponent Health => _healthComponent;
 	}
 }

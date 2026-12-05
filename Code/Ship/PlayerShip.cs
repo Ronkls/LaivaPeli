@@ -7,16 +7,26 @@ namespace GA.Ships
 		public Vector3 TargetPosition => GlobalPosition;
 		public Inventory Inventory { get; private set; }
 
+		private bool _isDead = false;
+
 		public override void _Ready()
 		{
 			base._Ready();
 
 			Level.Current.RegisterPlayer(this);
 			Inventory = this.GetNode<Inventory>();
+
+			if (Health != null)
+			{
+				Health.Died += OnPlayerDied;
+			}
 		}
 
 		public override void _PhysicsProcess(double delta)
 		{
+			if (_isDead)
+				return;
+
 			float deltaTime = (float)delta;
 			Vector3 velocity = Velocity;
 
@@ -53,6 +63,16 @@ namespace GA.Ships
 		{
 			Inventory.AddLoot(loot);
 			GD.Print(Inventory.ToString());
+		}
+
+		private void OnPlayerDied()
+		{
+			if (_isDead)
+				return;
+			_isDead = true;
+
+			Velocity = Vector3.Zero;
+			GD.Print("Game Over. Player died :c");
 		}
 	}
 }
